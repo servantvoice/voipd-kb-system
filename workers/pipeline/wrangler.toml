@@ -18,7 +18,7 @@ invocation_logs = true
 
 [[r2_buckets]]
 binding = "KB_BUCKET"
-bucket_name = "servant-voice-kb"  # Change to your R2 bucket name
+bucket_name = "my-kb"  # Change to your R2 bucket name
 
 [[workflows]]
 binding = "PIPELINE_WORKFLOW"

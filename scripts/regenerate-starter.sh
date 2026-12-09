@@ -22,7 +22,7 @@ set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 OUT="$SCRIPT_DIR/category-overrides-starter.json"
-BUCKET="servant-voice-kb"
+BUCKET="${KB_BUCKET:-my-kb}"  # your R2 bucket name; set KB_BUCKET to override
 
 if ! command -v jq &>/dev/null; then
   echo "Error: jq is required. Install it with: brew install jq" >&2

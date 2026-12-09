@@ -20,7 +20,7 @@ set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 CATALOG="$SCRIPT_DIR/category-overrides-starter.json"
-BUCKET="servant-voice-kb"
+BUCKET="${KB_BUCKET:-my-kb}"  # your R2 bucket name; set KB_BUCKET to override
 DRY_RUN=false
 FORCE=false
 
