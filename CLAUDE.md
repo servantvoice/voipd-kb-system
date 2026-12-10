@@ -103,7 +103,7 @@ The system is designed to be white-labeled. Brand names are never hardcoded in s
 
 - Shared code uses `buildConfig(env)` and `buildBrandingConfig(env)` — no module-level constants with deployment-specific values
 - Branding transforms are parameterized via `BrandingConfig` from env vars
-- `wrangler.toml` files have placeholder values for `name`, `bucket_name`, and `pattern` — no real deployment values committed
+- Each worker commits `wrangler.example.toml` with placeholder `name`, `bucket_name` and `pattern`; the real `wrangler.toml` beside it is gitignored and stays local. Edit both when a config field changes.
 - Workers import shared code via relative paths (`../../../shared/`)
 - `buildBreadcrumb(path, branding)` — pass branding so CloudieConnect slug variants display correctly
 

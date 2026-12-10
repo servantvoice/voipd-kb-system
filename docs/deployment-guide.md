@@ -61,9 +61,9 @@ cd public-kb && npm install && cd ..
 
 ## 3. Configure Workers
 
-### 3a. Edit wrangler.toml files
+### 3a. Create the wrangler.toml files
 
-Each worker has a `wrangler.toml` with placeholder values. Edit these:
+Each worker has a `wrangler.example.toml` with placeholder values. Copy it to `wrangler.toml` in the same folder, then change these fields. Git ignores `wrangler.toml`, so your values stay local:
 
 | Worker | File | Fields to change |
 |--------|------|-----------------|

@@ -47,9 +47,13 @@ cd voipd-kb-system
 npm install && cd public-kb && npm install && cd ..
 ```
 
-### 1. Edit wrangler.toml placeholders
+### 1. Create each worker's wrangler.toml
 
-Each worker's `wrangler.toml` has placeholder values for `name`, `bucket_name`, and (for internal) `pattern`. Edit these to match your deployment.
+Each worker has a `wrangler.example.toml` with placeholder values for `name`, `bucket_name`, and (for internal) `pattern`. Copy it to `wrangler.toml` in the same folder and change those values to match your deployment. Git ignores `wrangler.toml`, so your values stay local.
+
+```bash
+for w in crawl pipeline internal images; do cp workers/$w/wrangler.example.toml workers/$w/wrangler.toml; done
+```
 
 ### 2. Configure environment variables
 

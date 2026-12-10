@@ -22,7 +22,14 @@ set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 OUT="$SCRIPT_DIR/category-overrides-starter.json"
-BUCKET="${KB_BUCKET:-my-kb}"  # your R2 bucket name; set KB_BUCKET to override
+# R2 bucket: KB_BUCKET if set, else the bucket_name in your local
+# workers/internal/wrangler.toml (copied from wrangler.example.toml).
+WRANGLER_TOML="$SCRIPT_DIR/../workers/internal/wrangler.toml"
+BUCKET="${KB_BUCKET:-$( [ -f "$WRANGLER_TOML" ] && sed -nE 's/^bucket_name *= *"([^"]+)".*/\1/p' "$WRANGLER_TOML" | head -1 )}"
+if [ -z "$BUCKET" ]; then
+  echo "Error: set KB_BUCKET, or create workers/internal/wrangler.toml from wrangler.example.toml" >&2
+  exit 1
+fi
 
 if ! command -v jq &>/dev/null; then
   echo "Error: jq is required. Install it with: brew install jq" >&2

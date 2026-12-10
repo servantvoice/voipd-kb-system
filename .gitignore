@@ -21,3 +21,7 @@ exports/
 
 # opgate project manifest: names this setup's minter, zones and 1Password refs; kept local
 .agents/vault.json
+
+# Real Worker configs (bucket names, custom domain). Copy each wrangler.example.toml
+# to wrangler.toml beside it and fill in your values; the copies stay local.
+workers/*/wrangler.toml
