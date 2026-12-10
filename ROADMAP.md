@@ -22,7 +22,7 @@ Open content-review items, planned feature enhancements, and a changelog of comp
   - Make public after overrides are applied
 
 - [ ] [local-toll-free-porting/port-in-your-existing-numbers](/articles/local-toll-free-porting/port-in-your-existing-numbers)
-  - Needs override or a new custom article for Servant Voice clients (public-facing)
+  - Needs override or a new custom article for our own clients (public-facing)
   - Current content is partner-focused — porting process and details differ for partner customers
   - Consider writing a separate public article with partner-specific porting instructions
 
@@ -36,7 +36,7 @@ Open content-review items, planned feature enhancements, and a changelog of comp
   - Review content and formatting
 
 - [ ] [faqs/contacts-and-hours-of-operation](/articles/faqs/contacts-and-hours-of-operation)
-  - Phone numbers and more — review/override with Servant Voice contact info
+  - Phone numbers and more — review/override with our own (`BRAND_NAME`) contact info
 
 - [ ] [faqs/frequently-asked-questions](/articles/faqs/frequently-asked-questions)
   - Review and override some questions?
